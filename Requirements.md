@@ -1,12 +1,12 @@
 **As an** Admin 
 <br/>**I need** to be able to assign a task to a project
-**So that** the user can see what tasks are required for a specific project.
-
-**As an** Admin
-**I need** to be able to name a project/task
-**So that** the user can distinguish between projects/tasks.
-
-**As an** Admin
+<br/>**So that** the user can see what tasks are required for a specific project.
+<br/>
+<br/>**As an** Admin
+<br/>**I need** to be able to name a project/task
+<br/>**So that** the user can distinguish between projects/tasks.
+<br/>
+<br/>**As an** Admin
 **I need** to be able to remove a project/task from one user and assign to another individual
 **So that** projects/tasks are managed by the correct user.
 

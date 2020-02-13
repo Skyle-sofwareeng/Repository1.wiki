@@ -1,5 +1,5 @@
 **As an** Admin 
-**I need** to be able to assign a task to a project
+</n>**I need** to be able to assign a task to a project
 **So that** the user can see what tasks are required for a specific project.
 
 **As an** Admin
